@@ -2,8 +2,7 @@
   var box = document.getElementById('highlights');
   var items = box.querySelectorAll('.highlight');
   var pause = document.getElementById('highlight_pause');
-  var i = 0, hover = false;
-  var paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var i = 0, hover = false, paused = false;
   function show(step) {
     items[i].hidden = true;
     i = (i + step + items.length) % items.length;
