@@ -1,0 +1,19 @@
+# Rotating highlights shown on every page. Add, remove or reorder items freely.
+- label: Impact
+  text: 'Cited 5,528 times, with an h-index of 21 and an i10-index of 31 (<a href="https://scholar.google.com/citations?user=TzgMmnoAAAAJ">Google Scholar</a>, December 2026).'
+- label: Most cited paper
+  text: '<a href="https://doi.org/10.1080/10618600.2014.907095">Peeking Inside the Black Box</a> introduced Individual Conditional Expectation (ICE) plots and has been cited 2,696 times.'
+- label: Software
+  text: '<a href="https://github.com/kapelner/bartMachine">bartMachine</a>, an R package for Bayesian Additive Regression Trees, has about 379K downloads.'
+- label: New in 2026
+  text: '<a href="https://doi.org/10.1515/jci-2023-0053">The Optimality of Blocking Designs</a> in randomized experiments with general response, in the <i>Journal of Causal Inference</i>.'
+- label: Experimental design
+  text: '<a href="https://doi.org/10.1093/biomet/asz026">Nearly Random Designs with Greatly Improved Balance</a>, in <i>Biometrika</i>.'
+- label: Teaching
+  text: "Winner of the Queens College President's Award for Excellence in Teaching, March 2023."
+- label: Funding
+  text: 'Co-Investigator on a $1.9M Air Force Research Laboratory grant, 2022-2025.'
+- label: Crowdsourcing
+  text: '<a href="https://doi.org/10.1016/j.jebo.2013.03.003">Breaking Monotony with Meaning</a> has been cited 647 times and earned a Highly Cited Research certificate from its journal.'
+- label: Patent
+  text: '<a href="https://patents.justia.com/patent/11605463">Systems and Methods for Treatment Selection</a>, granted March 2023.'
