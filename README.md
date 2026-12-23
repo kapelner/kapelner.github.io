@@ -1,12 +1,9 @@
 # kapelner.github.io
 
-Static copy of [kapelner.com](https://kapelner.com), built by GitHub Pages with Jekyll.
+Home page for my R packages, paper code and course materials: <https://kapelner.github.io>
 
-- `_layouts/default.html`: header, navigation, photo, bio and footer shared by every page
-- `index.html`: home page (Teaching)
-- `education.html`, `publications.html`, `inventions.html`, `grants_et_al.html`, `consulting.html`, `tutoring.html`: page content
-- `_data/highlights.yml`: the rotating highlights shown on every page
-- `assets/style.css`: styles
-- `assets/kapelner/`: images
+- `index.html`: the whole page
+- `css/site.css`: styles, on top of the same Bootstrap theme pkgdown uses
+- `img/`: photo and package logos
 
-To edit the site, change a file and push to `main`.
+Star counts refresh from the GitHub API when the page loads.
