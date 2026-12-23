@@ -1,0 +1,128 @@
+---
+layout: default
+nav: inventions
+---
+<div id="pubs_intro">
+  I most love problem solving and engineering solutions.
+  <br>
+  Below are a sample of problems and their solutions (implemented as software). For a list of others, see my CV by clicking <a href="https://gradesly.com/adk_cv.pdf">here</a>.<br>
+</div>
+
+<table class="invention">
+  <tr>
+    <td colspan="2" style="text-align:center;"><h2>DictionarySquared</h2></td>
+    <td width="20%" valign="center" align="center" rowspan="5">
+      <div class="invention_images">
+      <img width="200" src="/assets/kapelner/dsqdr.jpg" alt=""><br><br>
+      <img width="200" src="/assets/kapelner/context.jpg" alt=""><br><br>
+      <img width="200" src="/assets/kapelner/caption.jpg" alt=""><br><br>
+      <img width="200" src="/assets/kapelner/ies.jpg" alt="">
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td width="15%" valign="top" align="right">Problem:&nbsp;</td>
+    <td width="70%" valign="top">
+      How do we learn vocabulary? Is there an optimal way to learn?
+    </td>
+  </tr>
+  <tr>
+    <td width="15%" valign="top" align="right">Solution:&nbsp;</td>
+    <td width="70%" valign="top">
+      I built a fun and interactive vocabulary training program based on 50 years of vocabulary research. We learn from seeing and hearing the word in <i>context</i> over many repeated exposures. Contexts can be written (like the second image on the right), spoken or visual (like the third image on the right). The site is individually tailored so that each student progresses with words based on their current vocabulary level and the word is reviewed based on an optimally spaced schedule. The training program has been used by thousands of high school students over the past five years. Recently, I've teamed up with professors from University of Pittsburgh, Carnegie Mellon and University of South Carolina to create a research team. We just received $1.5M funding for further development from the Institute of Educational Sciences, a division of the United States Department of Education (see <a href="/grants_et_al">grants</a> section).
+    </td>
+  </tr>
+  <tr>
+    <td width="15%" valign="top" align="right">Available at:&nbsp;</td>
+    <td width="70%" valign="top">
+      <a target="_blank" href="http://dictionarysquaredresearch.sc.edu">dictionarysquaredresearch.sc.edu</a> for school use on the IES development grant.
+    </td>
+  </tr>
+</table>
+<table class="invention">
+  <tr>
+    <td colspan="2" style="text-align:center;"><h2>bartMachine</h2></td>
+    <td width="20%" valign="center" align="center" rowspan="5">
+      <img width="200" src="/assets/kapelner/bart.jpg" alt="">
+      <img width="200" src="/assets/kapelner/function_estimation.jpg" alt="">
+      <img width="200" src="/assets/kapelner/bart_eq.jpg" alt="">
+    </td>
+  </tr>
+  <tr>
+    <td width="10%" valign="top" align="right">Problem:&nbsp;</td>
+    <td width="70%" valign="top">
+      Non-parametric function estimation. This is a problem most fundamental to statistics and computer science - given a set of inputs X and response y, we need to estimate the function f which links the response and the inputs, y = f(X).
+    </td>
+  </tr>
+  <tr>
+    <td width="10%" valign="top" align="right">Solution:&nbsp;</td>
+    <td width="70%" valign="top">
+      We implemented the algorithm Bayesian Additive Regression Trees in Java and wrapped it into an R package which is freely available. Our machine learning suite is fast, lightweight and parallelized and contains many added features such as variable importance testing, variable selection, interaction detection, convergence diagnostics and partial dependence plots.
+    </td>
+  </tr>
+  <tr>
+    <td width="10%" valign="top" align="right">Available at:&nbsp;</td>
+    <td width="70%" valign="top">
+      <a href="http://cran.r-project.org/web/packages/bartMachine/index.html">CRAN</a> for download (available within R), <a href="https://github.com/kapelner/bartMachine">github.com</a> for open-source code and papers are available on my <a href="/publications">publications page</a> under the keyword "bayesian non-parametric learning."
+    </td>
+  </tr>
+  <tr>
+    <td width="10%" valign="top" align="right">Collaborators:&nbsp;</td>
+    <td width="70%" valign="top">
+      <a href="http://scholar.google.com/citations?user=JbpcbD8AAAAJ">Justin Bleich</a>, <a href="http://www-stat.wharton.upenn.edu/~edgeorge/">Ed George</a>
+    </td>
+  </tr>
+</table>
+<table class="invention">
+  <tr>
+    <td colspan="2" style="text-align:center;"><h2>GemIdent</h2></td>
+    <td width="20%" valign="center" align="center" rowspan="5">
+      <img width="200" src="/assets/kapelner/example_image.jpg" alt="">
+      <img width="150" src="/assets/kapelner/training.jpg" alt="">
+      <img width="150" src="/assets/kapelner/jss.jpg" alt="">
+      <img width="200" src="/assets/kapelner/jss_screenshot.jpg" alt="">
+      <img width="200" src="/assets/kapelner/heatmap.jpg" alt="">
+    </td>
+  </tr>
+  <tr>
+    <td width="10%" valign="top" align="right">Problem:&nbsp;</td>
+    <td width="70%" valign="top">
+      We were presented with microscopic images of lymph nodes from cancer patients captured by automatic light microscopy at 10x. An example image is on the right (top). We believed there were clinically significant spatial patterns to the immune and cancer cells, thus we were charged with the task of developing software to resolve the centroids of each cell nucleus.
+    </td>
+  </tr>
+  <tr>
+    <td width="10%" valign="top" align="right">Solution:&nbsp;</td>
+    <td width="70%" valign="top">
+      We opted for a supervised statistical learning solution. This means that a user would provide pixel examples of the different cells (as well as pixel examples of non-cells, see second image). We noticed that few colors were relevant: the colors of the stains such as red, blue and brown and the background, white. We then extract features of each pixel by looking at these colors in surrounding pixels at different radii to create "color scores" (see third image). These scores for many radii and all colors are arranged in a design matrix which is used to build a random forests model. This model then performs the multinomial classification of all pixels. To resolve centroids, simple heuristics are used to split blobs of classified pixels and find their centers. The above procedure is wrapped in a visual user interface programmed in Java (see fourth image). The procedure can then be run automatically on scanned images that comprise entire tissues and spatial relationships can be found (see last image). The procedure is additionally useful for any images with few colors where the objects of interest are homogeneously colored and shaped.
+    </td>
+  </tr>
+  <tr>
+    <td width="10%" valign="top" align="right">Available at:&nbsp;</td>
+    <td width="70%" valign="top">
+      <a href="https://github.com/kapelner/GemIdent">github.com</a> to download the executable and the open-source code. Papers are available as links in my cv <a href="https://gradesly.com/adk_cv.pdf">here</a>.
+    </td>
+  </tr>
+  <tr>
+    <td width="10%" valign="top" align="right">Collaborators:&nbsp;</td>
+    <td width="70%" valign="top">
+      <a href="http://statweb.stanford.edu/~susan/">Susan Holmes</a>, <a href="http://www.cityofhope.org/people/lee-peter">Peter P. Lee</a>
+    </td>
+  </tr>
+</table>
+<div style="height:1px;"></div>
+
+<div class="cv_lists">
+<h3 class="list_title">Open source packages (approximate downloads, November 2026)</h3>
+<ul>
+  <li><a href="https://github.com/kapelner/bartMachine">bartMachine</a> (R): a flexible machine learning suite with advanced tools and customization. <span class="stat">379K</span></li>
+  <li><a href="https://github.com/kapelner/ICEbox">ICEbox</a> (R): a visualization toolbox that gives insight into how machine learning works. <span class="stat">151K</span></li>
+  <li><a href="https://github.com/kapelner/GreedyExperimentalDesign">GreedyExperimentalDesign</a> (R): better experimental designs and tools to support them. <span class="stat">41K</span></li>
+  <li><a href="https://github.com/kapelner/PTE">PTE</a> (R): inference for personalized medicine models. <span class="stat">40K</span></li>
+  <li><a href="https://github.com/kapelner/optDesignSlopeInt">optDesignSlopeInt</a> (R): optimal slope-to-intercept designs. <span class="stat">27K</span></li>
+  <li><a href="https://github.com/kapelner/EDI">EDI</a> (R) and <a href="https://pypi.org/project/edi_kernels/">edi_kernels</a> (Python): a fast experimental design and inference suite, new in 2026.</li>
+</ul>
+<h3 class="list_title">Patent</h3>
+<ul>
+  <li><a href="https://patents.justia.com/patent/11605463">Systems and Methods for Treatment Selection</a>, #11605463, granted March 14, 2023 (with Caitrin Armstrong, David Benrimoh, Robert Fratila, Akiva Kleinerman, Joseph Mehltretter and Ariel Rosenfeld).</li>
+</ul>
+</div>
