@@ -1,0 +1,31 @@
+@font-face { font-family: 'ocr-a-std'; src: url(/assets/ocr.ttf) format("truetype"); }
+a { color: #417397; text-decoration: underline; }
+body#kapelner_home { font-family: "Verdana"; font-size: 12px; background-color: white; }
+body#kapelner_home h2 { font-family: "Impact"; font-size: 27px; color: #417397; margin: 0; padding: 0; text-decoration: underline; font-weight: 100; letter-spacing: 2px; }
+div#kapelner_center_wrap { background-image: url("/assets/kapelner/background.png"); background-repeat: repeat-y; width: 1200px; }
+div#kapelner_center { width: 800px; background-color: white; text-align: center; }
+div.main_content_wrapper { text-align: left; font-family: "Arial"; color: #494949; }
+div.main_content_wrapper table { padding: 5px; }
+div.main_content_wrapper table td { padding-bottom: 30px; }
+div#contact_me_box { padding: 10px; font-size: 15px; }
+div.kapelner_header { width: 900px; background-color: #417397; font-family: "ocr-a-std"; font-size: 11pt; color: #ffffff; height: 54px; margin-bottom: 3px; }
+div.kapelner_header a { color: #ffffff; font-weight: 400; }
+div.kapelner_header a.banner_link { float: left; padding: 5px; margin: 3px; text-decoration: none; text-align: center; }
+div.kapelner_header a.banner_link:hover, div.kapelner_header a.banner_current { background-color: black; padding: 6px; }
+div#bigname_bio { overflow: auto; }
+div#my_photo { float: left; padding: 10px; margin-right: 10px; margin-bottom: 10px; font-size: 10px; background-color: #d6d6d6; }
+p#short_bio { padding-top: 10px; margin-left: 10px; font-family: "Verdana"; font-size: 12px; color: #626262; text-align: left; }
+div.school_name, div.degree { font-size: 16px; }
+div.degree_comment { font-size: 12px; padding-right: 20px; }
+div#pubs_intro { padding: 30px; }
+div.main_content_wrapper table.invention { border-collapse: separate; border-spacing: 0 10px; padding: 10px; background-color: rgba(65, 115, 151, 0.1); margin: 10px; }
+div.main_content_wrapper table.invention td { padding: 0; }
+table.invention div.invention_images { padding: 10px; }
+div#highlights { position: relative; box-sizing: border-box; height: 72px; margin: 10px 10px 15px; padding: 12px 110px 12px 15px; background-color: rgba(65, 115, 151, 0.1); border-left: 5px solid #417397; font-size: 14px; line-height: 1.5; text-align: left; color: #494949; }
+div#highlights .highlight_label { font-weight: bold; color: #417397; margin-right: 6px; }
+div#highlight_controls { position: absolute; right: 8px; bottom: 6px; }
+div#highlight_controls button { border: 0; background: none; color: #417397; cursor: pointer; font-family: "Verdana"; font-size: 12px; padding: 4px; }
+h3.list_title { color: #417397; font-size: 17px; margin: 25px 0 8px; }
+div.cv_lists { padding: 0 30px 30px; font-size: 14px; line-height: 1.45; }
+div.cv_lists li { margin-bottom: 8px; }
+span.stat { color: #417397; font-weight: bold; white-space: nowrap; }
