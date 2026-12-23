@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ site.title }}</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KFDH3BTG5F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KFDH3BTG5F');
+  </script>
+</head>
+<body id="kapelner_home">
+<center>
+<div id="kapelner_center_wrap">
+  <div class="kapelner_header">
+    <a class="banner_link{% if page.nav == 'education' %} banner_current{% endif %}" href="/education">Experience, Education,<br>Awards &amp; Skills</a>
+    <a class="banner_link{% if page.nav == 'publications' %} banner_current{% endif %}" href="/publications">Publications</a>
+    <a class="banner_link{% if page.nav == 'inventions' %} banner_current{% endif %}" href="/inventions">Inventions</a>
+    <a class="banner_link{% if page.nav == 'teaching' %} banner_current{% endif %}" href="/">Teaching</a>
+    <a class="banner_link{% if page.nav == 'grants' %} banner_current{% endif %}" href="/grants_et_al">Grants, Presentations,<br>&amp; Service</a>
+  </div>
+  <div id="kapelner_center">
+    <div id="kapelner_top_page">
+      <div id="bigname_bio">
+        <div id="my_photo"><img src="/assets/kapelner/photoshoot.jpg" width="350" height="425" alt="Adam Kapelner"></div>
+        <br>
+        <img src="/assets/kapelner/bigname.png" width="290" height="180" alt="Adam Kapelner, Ph.D."><br>
+        <p id="short_bio">
+          I'm an Associate Professor of Data Science and Statistics at Hebrew University of Jerusalem and a Professor of Mathematics at Queens College (QC), CUNY in New York City (on leave). My Ph.D. and Masters is in Statistics from Wharton / UPenn. My doctoral thesis and current research program concentrates on improving the design of randomized experiments. We recently proved Pairwise Matching designs are optimal nearly for general outcome metrics (see <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/sta4.70058">here</a>). I also develop <a href="https://cran.r-project.org/web/packages/EDI/index.html">EDI</a> (Experimental Design and Inference), an R package that pairs fixed and sequential experimental designs with the exact, asymptotic, and distribution-free inference procedures valid for each design across continuous, incidence, count, proportion, survival, and ordinal outcomes (see <a href="https://github.com/kapelner/EDI">here</a>).<br>
+          <br>
+          Before graduate school, I was a software engineer building web applications. I still use these skills to run social science experiments and I'm interested in investigating racism and other types of discrimination (e.g. see <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0267537">here</a>). My undergrad was in mathematics &amp; computational science at Stanford.<br>
+          <br>
+          I have a special love for teaching and mentoring. I helped to create and now administer QC's undergrad <a href="https://www.qc.cuny.edu/aac/wp-content/uploads/sites/84/2022/10/Data-Science-Statistics-BA-4-Year-Plan.pdf">Data Science and Statistics concentration</a>. My QC undergraduate alumni have gone on to data science, data engineering, data analyst, deployment strategist and actuary careers at Wells Fargo, Palantir, Amazon, NASA, Grant Thornton, Webster Bank, various tech startups, startup founders. Some of them continued to PhD programs at NYU, Columbia, Rutgers and Drexel.<br>
+          <br>
+          I can't maintain all the pages of this website, so most of their information are all contained in my CV. For a printable PDF of my most recent CV, click <a href="https://gradesly.com/adk_cv.pdf">here</a>. My github is <a href="https://github.com/kapelner">here</a>. I'm also available for private tutoring (in advanced mathematics, computer science, data science) and data science consulting which I've done for <a href="https://www.tesorio.com/">Tesorio</a> and <a href="https://www.coatue.com/">Coatue Management</a> among others.<br>
+          <br>
+          I also run the <a href="https://gradesly.com">gradesly.com</a> website.<br>
+        </p>
+      </div>
+    </div>
+    <div id="highlights" role="region" aria-label="Highlights">
+      {% for h in site.data.highlights %}<div class="highlight"{% unless forloop.first %} hidden{% endunless %}><span class="highlight_label">{{ h.label }}</span> {{ h.text }}</div>
+      {% endfor %}
+      <div id="highlight_controls" hidden>
+        <button type="button" data-step="-1" aria-label="Previous highlight">&lsaquo;</button>
+        <button type="button" id="highlight_pause">pause</button>
+        <button type="button" data-step="1" aria-label="Next highlight">&rsaquo;</button>
+      </div>
+    </div>
+    <div class="main_content_wrapper">
+{{ content }}
+    </div>
+  </div>
+  <div class="kapelner_header">
+    <div id="contact_me_box">
+      <table width="100%"><tr>
+        <td style="text-align: left;">Contact me by email at <a href="mailto:kapelner@gmail.com">kapelner@gmail.com</a></td>
+        <td style="text-align: right;">&copy; {{ site.time | date: "%Y" }} Dr. Adam Kapelner</td>
+      </tr></table>
+    </div>
+  </div>
+</div>
+</center>
+<script src="/assets/highlights.js"></script>
+</body>
+</html>
